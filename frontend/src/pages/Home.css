@@ -1,0 +1,291 @@
+.home-page {
+  width: 100%;
+  overflow: hidden;
+  color: #18352b;
+  background: #f5f8f2;
+}
+
+/* Hero Section */
+.home-page .hero {
+  min-height: 580px;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 40px;
+  padding: 75px 8%;
+  background: linear-gradient(120deg, #e8f1e5, #f8f7ed);
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.hero-tag {
+  display: inline-block;
+  padding: 9px 18px;
+  margin-bottom: 20px;
+  border-radius: 30px;
+  background: #d8e9d5;
+  color: #28633e;
+  font-weight: 600;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 5vw, 62px);
+  line-height: 1.12;
+  margin-bottom: 22px;
+  color: #183b2b;
+}
+
+.hero h1 span {
+  color: #4b9259;
+}
+
+.hero p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #58685d;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.hero-buttons a {
+  display: inline-block;
+  padding: 14px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  background: #286b43;
+  color: white;
+  transition: 0.3s;
+}
+
+.hero-buttons a:hover {
+  background: #174b2d;
+  transform: translateY(-3px);
+}
+
+.hero-buttons .secondary-btn {
+  background: white;
+  color: #286b43;
+  border: 1px solid #286b43;
+}
+
+.hero-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 480px;
+  height: 390px;
+  object-fit: cover;
+  border-radius: 28px;
+  box-shadow: 0 20px 45px rgba(28, 65, 39, 0.16);
+}
+
+.hero-floating-card {
+  position: absolute;
+  bottom: 20px;
+  left: -15px;
+  padding: 17px 22px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  font-weight: 600;
+}
+
+/* Mission Section */
+.mission-strip {
+  padding: 55px 8%;
+  text-align: center;
+  background: white;
+}
+
+.mission-strip h2 {
+  color: #286b43;
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.mission-strip p {
+  max-width: 800px;
+  margin: auto;
+  color: #68756b;
+  line-height: 1.8;
+}
+
+/* Impact Section */
+.impact-section {
+  padding: 65px 8%;
+  text-align: center;
+}
+
+.impact-section h2 {
+  font-size: 32px;
+  margin-bottom: 35px;
+  color: #183b2b;
+}
+
+.impact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.impact-card {
+  padding: 30px 20px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(30, 70, 40, 0.07);
+}
+
+.impact-card h3 {
+  font-size: 36px;
+  color: #39834e;
+  margin-bottom: 10px;
+}
+
+.impact-card p {
+  color: #68756b;
+}
+
+/* How It Works */
+.how-section {
+  padding: 70px 8%;
+  text-align: center;
+  background: white;
+}
+
+.how-section h2 {
+  font-size: 32px;
+  margin-bottom: 35px;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.step-card {
+  padding: 30px 22px;
+  background: #f2f7ef;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.step-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(30, 70, 40, 0.1);
+}
+
+.step-card h3 {
+  color: #286b43;
+  margin-bottom: 12px;
+}
+
+.step-card p {
+  color: #68756b;
+  line-height: 1.7;
+}
+
+/* Green Cycle */
+.green-cycle-section {
+  padding: 70px 8%;
+  text-align: center;
+  background: #e8f1e5;
+}
+
+.green-cycle-section h2 {
+  font-size: 32px;
+  color: #205b35;
+  margin-bottom: 15px;
+}
+
+.green-cycle-section p {
+  max-width: 750px;
+  margin: 0 auto 25px;
+  line-height: 1.8;
+  color: #58685d;
+}
+
+.green-cycle-section a {
+  display: inline-block;
+  padding: 13px 25px;
+  background: #286b43;
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+/* Join Section */
+.join-section {
+  padding: 75px 8%;
+  text-align: center;
+  background: #205b35;
+  color: white;
+}
+
+.join-section h2 {
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.join-section p {
+  margin-bottom: 25px;
+  line-height: 1.7;
+}
+
+.join-section a {
+  display: inline-block;
+  padding: 14px 28px;
+  background: white;
+  color: #205b35;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: 700;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .home-page .hero {
+    grid-template-columns: 1fr;
+    padding: 50px 6%;
+    text-align: center;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-image {
+    height: 280px;
+  }
+
+  .hero-floating-card {
+    left: 5px;
+  }
+
+  .impact-grid,
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mission-strip,
+  .impact-section,
+  .how-section,
+  .green-cycle-section,
+  .join-section {
+    padding: 45px 6%;
+  }
+}

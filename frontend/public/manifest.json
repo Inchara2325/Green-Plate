@@ -1,0 +1,10 @@
+{
+  "name": "Green Plate",
+  "short_name": "Green Plate",
+  "description": "Share food and reduce food waste.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f8f2",
+  "theme_color": "#237447"
+}
