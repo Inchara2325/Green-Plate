@@ -13,3 +13,7 @@ __pycache__/
 *.pyc
 .env
 dist/
+backend/.env
+backend/vapid_private.pem
+backend/__pycache__/
+frontend/dist/
